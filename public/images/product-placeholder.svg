@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#f2f2f2"/>
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#d4d4d4" stroke-width="2"/>
+  <g fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" transform="translate(210 250)">
+    <path d="M90 28c0-16-12-28-28-28S34 12 34 28"/>
+    <path d="M90 28v32L0 120h180L90 60"/>
+    <rect x="30" y="160" width="120" height="120" fill="#e5e5e5" stroke="#1a1a1a" stroke-width="2"/>
+  </g>
+  <text x="300" y="610" text-anchor="middle" fill="#0a0a0a" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="8">RACHEL</text>
+  <text x="300" y="646" text-anchor="middle" fill="#595959" font-family="Tahoma, sans-serif" font-size="18">پوشاک راشل</text>
+</svg>
